@@ -118,7 +118,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="home-affiliation">
 <p>University of British Columbia, Vancouver, Canada</p>
 </div>
-<p>I am a <strong>postdoctoral associate</strong> at the University of British Columbia’s Bureau of Intelligent Transportation Systems and Active Mobility. My research focuses on <strong>vulnerable road user behavioral modeling</strong> for proactive safety analysis. More specifically, we investigate how evasive actions can inform estimates of interaction risk, with applications in adaptive traffic signal control, collision warning systems, and autonomous vehicle testing.</p>
+<p>I am a <strong>postdoctoral associate</strong> at the University of British Columbia’s Bureau of Intelligent Transportation Systems and Active Mobility. My research focuses on <strong>vulnerable road user behavioral modelling</strong> for proactive safety analysis. More specifically, we investigate how road user behavior can be used for risk estimation and trajectory prediction, with applications in adaptive traffic signal control, collision warning systems, and autonomous vehicle testing.</p>
 <p>I am also a <strong>sessional lecturer</strong> at UBC, where I teach <a href="https://vancouver.calendar.ubc.ca/course-descriptions/courses/civlv-301-modelling-and-decision-making-civil-engineering">CIVL 301, Modelling and Decision-Making in Civil Engineering</a>.</p>
 <div class="contact-links">
 <p><a href="mailto:lanzaro@mail.ubc.ca" aria-label="Email Gabriel Lanzaro" title="Email"><i class="bi bi-envelope-fill" aria-hidden="true"></i></a> <a href="https://ca.linkedin.com/in/gabriel-lanzaro" aria-label="Gabriel Lanzaro on LinkedIn" title="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a> <a href="https://scholar.google.com/citations?user=0v14sCQAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" aria-label="Gabriel Lanzaro on Google Scholar, newest publications first" title="Google Scholar"><i class="bi bi-mortarboard-fill" aria-hidden="true"></i></a> <a href="https://orcid.org/0000-0001-9132-1421" aria-label="Gabriel Lanzaro on ORCID" title="ORCID"><span class="orcid-icon" aria-hidden="true">iD</span></a></p>
@@ -216,7 +216,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/gabriellanzaro\.github\.io\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

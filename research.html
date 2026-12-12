@@ -120,11 +120,11 @@ ul.task-list li input[type="checkbox"] {
 <p>Microscopic traffic simulation has been increasingly used for proactive safety assessment; however, it is often difficult to reproduce the uncertainty in how road users respond to one another in conflict situations. My research uses <strong>multi-agent inverse reinforcement learning</strong> to infer reward functions from observed trajectories and estimate their sequences of decisions. We model road users as rational decision-makers subject to an equilibrium structure, which allows the model to reproduce evasive responses and compare behavior across traffic environments. This framework has been combined with <strong>extreme value theory</strong> to test whether the most severe simulated conflicts yield risk estimates consistent with those from observed interactions. Together, these methods provide a basis for testing whether simulated road user behavior is realistic enough for proactive safety assessment and autonomous vehicle evaluation.</p>
 <div class="research-figures">
 <div class="research-figure">
-<p><img src="images/research/aap-reward-functions.jpg" alt="Inferred reward functions across three cities" loading="lazy"></p>
+<p><img src="images/publications/paper-18.jpg" alt="Inferred reward functions across three cities" loading="lazy"></p>
 <p>Inferred reward functions for vehicle–pedestrian interactions in Boston, Cairo, and Singapore reveal differences in behavioral preferences across the three cities.</p>
 </div>
 <div class="research-figure">
-<p><img src="images/research/expert-systems-figure-7.jpg" alt="Post-encroachment time distributions across four cities" loading="lazy"></p>
+<p><img src="images/publications/paper-14.jpg" alt="Post-encroachment time distributions across four cities" loading="lazy"></p>
 <p>Post-encroachment time distributions across four cities suggest that transferring behavioral agents between cities can produce more severe simulated interactions.</p>
 </div>
 </div>
@@ -142,11 +142,11 @@ ul.task-list li input[type="checkbox"] {
 <p>My research has also focused on developing decision-support methods for traffic operations and highway design. For example, in Vancouver, British Columbia, we proposed a dynamic traffic signal controller that uses <strong>deep reinforcement learning</strong> to decide when to introduce leading pedestrian intervals of different durations. The controller incorporates pedestrian crash risk estimated from traffic conflicts using Bayesian extreme value theory, allowing it to account for both safety and mobility. In addition, we developed a <strong>fuzzy expert system</strong> that translates practitioners’ judgments into rules for setting speed limits in Brazil. A related classifier uses average slope and slope variation to distinguish level, rolling, and mountainous terrain for geometric design. More broadly, this work connects traffic observations and engineering judgment to decisions that improve safety and mobility across transportation networks.</p>
 <div class="research-figures">
 <div class="research-figure">
-<p><img src="images/research/cjce-revised-figure-7a.png" alt="Traffic conflicts per cycle for three signal-control strategies" loading="lazy"></p>
+<p><img src="images/publications/paper-17.png" alt="Traffic conflicts per cycle for three signal-control strategies" loading="lazy"></p>
 <p>Traffic conflicts per cycle under dynamic signal control, fixed adaptive signal control, and a static five-second leading pedestrian interval in Vancouver, British Columbia.</p>
 </div>
 <div class="research-figure">
-<p><img src="images/research/fuzzy-speed-figure-7.jpg" alt="Fuzzy-system speed limits compared with expert recommendations" loading="lazy"></p>
+<p><img src="images/publications/paper-09.jpg" alt="Fuzzy-system speed limits compared with expert recommendations" loading="lazy"></p>
 <p>Speed limits estimated by a fuzzy controller compared with expert recommendations for Brazilian highway scenarios.</p>
 </div>
 </div>
@@ -164,11 +164,11 @@ ul.task-list li input[type="checkbox"] {
 <p>Current design guides typically assume conservative values for the design parameters, which can be problematic as we are not able to estimate the risk from not meeting these standards. In British Columbia, we used <strong>system reliability analysis</strong> to estimate the probability of insufficient sight distance, vehicle skidding, or rollover. These risk estimates can also be incorporated into more probabilistic design recommendations. For example, <strong>reliability-based optimization</strong> methods were applied to vary cross-section dimensions across successive curves. This framework considered both crash modification factors and design consistency. Building on this work, I plan to investigate how transportation infrastructure can withstand disruptions and recover service, extending the focus from reliability to resilience.</p>
 <div class="research-figures">
 <div class="research-figure">
-<p><img src="images/research/reliability-2021-figure-6a.png" alt="System probability of noncompliance versus middle ordinate" loading="lazy"></p>
+<p><img src="images/publications/paper-04.png" alt="System probability of noncompliance versus middle ordinate" loading="lazy"></p>
 <p>System probability of noncompliance across middle-ordinate values, illustrating the limits of using design-guide compliance alone to quantify risk.</p>
 </div>
 <div class="research-figure">
-<p><img src="images/research/reliability-2024-figure-5.png" alt="Crash modification factor ratios across design optimization scenarios" loading="lazy"></p>
+<p><img src="images/publications/paper-11.png" alt="Crash modification factor ratios across design optimization scenarios" loading="lazy"></p>
 <p>Crash modification factor ratios across optimization scenarios that vary highway cross-section dimensions on the Sea-to-Sky Highway in British Columbia.</p>
 </div>
 </div>
@@ -259,7 +259,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/gabriellanzaro\.github\.io\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
